@@ -2,6 +2,10 @@
 
 Personal portfolio for Ezra Khisa, an ICT student at KCA University in Kenya, focused on software engineering, practical systems, and technology consulting.
 
+## Live portfolio
+
+[Open Ezra’s portfolio](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/)
+
 ## Portfolio sections
 
 - Dashboard and professional introduction
@@ -10,9 +14,16 @@ Personal portfolio for Ezra Khisa, an ICT student at KCA University in Kenya, fo
 - Services and contact details
 - Community volunteering, rugby, and 2026 innovation recognition
 
+## Education and training
+
+- Bachelor of Information Communication Technology — KCA University (current)
+- Maranda High School — secondary education
+- Certificate course — PLP Academy
+- Short cybersecurity course — CyberClass
+
 ## Projects
 
-Each link opens the project GitHub source repository.
+Each project link opens the GitHub source repository. Only the portfolio is currently deployed as a live website; the PHP/MySQL applications need PHP-capable hosting to run as public demos.
 
 | Project | Summary | Source |
 | --- | --- | --- |
@@ -33,9 +44,9 @@ The Transport Management Information System (TMIS) is shown in the portfolio as 
 
 The portfolio uses plain HTML, CSS, and JavaScript. It does not need a database or build step.
 
-## Hosting note
+## Hosting notes
 
-The portfolio itself is a static site and can be hosted on GitHub Pages. PHP/MySQL projects need a PHP-capable web host and a database; GitHub Pages can host their documentation and source links, but it does not run PHP.
+GitHub Pages hosts the static portfolio. It does not run PHP or MySQL, so PHP/MySQL projects need a PHP-capable web host and a database for public live demos.
 
 ## Contact
 
