@@ -1,19 +1,43 @@
 # Ezra Khisa — Portfolio
 
-A responsive personal portfolio for Ezra Khisa, ICT student at KCA University and aspiring software engineer in Kenya.
+Personal portfolio for Ezra Khisa, an ICT student at KCA University in Kenya, focused on software engineering, practical systems, and technology consulting.
 
-## Sections
-- Overview and profile snapshot
-- About, skills, and tools
-- Selected projects with GitHub source links
-- Education, recognition, community service, and rugby
-- Services and email contact
+## Portfolio sections
 
-## Run locally
-Open `index.html` in a browser. The project uses plain HTML, CSS, and JavaScript and does not require a database or build step.
+- Dashboard and professional introduction
+- About, skills, education, and experience
+- Seven software projects
+- Services and contact details
+- Community volunteering, rugby, and 2026 innovation recognition
+
+## Projects
+
+Each link opens the project GitHub source repository.
+
+| Project | Summary | Source |
+| --- | --- | --- |
+| Omukambisi Inventory | Inventory, sales, purchasing, suppliers, deliveries, and fleet tools | [Open repository](https://github.com/Nyamwezi-art/Omukambisi-Inventory) |
+| PocketMate | Student budgeting and personal finance tracker | [Open repository](https://github.com/Nyamwezi-art/PocketMate) |
+| SmartFleet | Fleet, trip, fuel, and maintenance management | [Open repository](https://github.com/Nyamwezi-art/SmartFleet) |
+| Inventory Management System | Stock, sales, purchases, customers, suppliers, expenses, and reports | [Open repository](https://github.com/Nyamwezi-art/Inventory-Management-System) |
+| Mini ERP System | CRM, finance, fleet, logistics, and sales modules | [Open repository](https://github.com/Nyamwezi-art/Mini-ERP-System) |
+| Construction Management System | Construction inventory, deliveries, trucks, sales, finance, and reporting | [Open repository](https://github.com/Nyamwezi-art/Construction-Management-System) |
+| Course Registration System | Java coursework for students, lecturers, units, grades, and registration | [Open repository](https://github.com/Nyamwezi-art/Course-Registration-System) |
+
+The Transport Management Information System (TMIS) is shown in the portfolio as a concept, not as a completed repository.
+
+## Run the portfolio locally
+
+1. Clone this repository.
+2. Open index.html in a browser.
+
+The portfolio uses plain HTML, CSS, and JavaScript. It does not need a database or build step.
+
+## Hosting note
+
+The portfolio itself is a static site and can be hosted on GitHub Pages. PHP/MySQL projects need a PHP-capable web host and a database; GitHub Pages can host their documentation and source links, but it does not run PHP.
 
 ## Contact
-Email: mnyamwezi635@gmail.com
-GitHub: https://github.com/Nyamwezi-art
 
-Project source repositories are private while Ezra reviews them.
+- Email: [mnyamwezi635@gmail.com](mailto:mnyamwezi635@gmail.com)
+- GitHub: [Nyamwezi-art](https://github.com/Nyamwezi-art)
