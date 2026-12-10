@@ -57,10 +57,10 @@ GitHub Pages hosts the static portfolio. It does not run PHP or MySQL, so PHP/My
 
 These lightweight, GitHub Pages demos let visitors explore each project in a browser without installing PHP or MySQL. They use fictional sample records, require no sign-in, and do not connect to a live database. Add, search, filter, and CSV actions only affect the current browser session or download sample data.
 
-- [Omukambisi Inventory demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/omukambisi/)
-- [PocketMate demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/pocketmate/)
-- [SmartFleet demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/smartfleet/)
-- [Inventory Management System demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/inventory/)
-- [Mini ERP demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/erp/)
-- [Construction Management System demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/construction/)
-- [Course Registration System demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/course/)
+- [Omukambisi Inventory demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/omukambisi/index.html)
+- [PocketMate demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/pocketmate/index.html)
+- [SmartFleet demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/smartfleet/index.html)
+- [Inventory Management System demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/inventory/index.html)
+- [Mini ERP demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/erp/index.html)
+- [Construction Management System demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/construction/index.html)
+- [Course Registration System demo](https://nyamwezi-art.github.io/EzraKhisa-Portfolio/demos/course/index.html)
