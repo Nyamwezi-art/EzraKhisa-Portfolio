@@ -1,6 +1,6 @@
 # Ezra Khisa — Portfolio
 
-Personal portfolio for Ezra Khisa, an ICT student at KCA University in Kenya, focused on software engineering, practical systems, and technology consulting.
+Personal portfolio for Ezra Khisa, an ICT student at KCA University in Kenya, focused on software engineering and practical systems.
 
 ## Live portfolio
 
@@ -8,44 +8,37 @@ Personal portfolio for Ezra Khisa, an ICT student at KCA University in Kenya, fo
 
 ## Portfolio sections
 
-- Dashboard and professional introduction
+- Professional overview and contact dashboard
 - About, skills, education, and experience
-- Seven software projects
-- Services and contact details
-- Community volunteering, rugby, and 2026 innovation recognition
+- Seven project cards with individual case-study dialogs
+- Project cover images and three-screen galleries, with labelled placeholders when images are not supplied
+- Services, community volunteering, rugby, and innovation recognition
+
+## Project case studies
+
+Every project card has a **View project** case study and a direct **GitHub repository** link. Case studies include the project overview, problem, approach, contribution, challenges, feature list, technology badges, and a screenshot gallery. The PHP and MySQL projects do not currently have hosted demo URLs, so the case studies mark this clearly rather than linking to a non-working demo.
+
+## Screenshots
+
+See [assets/projects/README.md](assets/projects/README.md) for file names and folder locations. The Omukambisi gallery contains three actual application screens, cropped to omit browser chrome and the account name. Customer and invoice data in the older dashboard capture was excluded. PocketMate, SmartFleet, and the other projects show explicit replacement placeholders until real screenshots are supplied.
 
 ## Education and training
 
-- Bachelor of Information Communication Technology — KCA University (current)
-- Maranda High School — secondary education
+- Bachelor of Information Communication Technology — KCA University
+- Maranda High School
 - Certificate course — PLP Academy
-- Short cybersecurity course — CyberClass
+- Cybersecurity short course — CyberClass
 
-## Projects
-
-The portfolio introduces seven practical software projects across inventory, finance, transport, construction, and education. Each project card opens its source code.
-
-| Project | Summary | Source |
-| --- | --- | --- |
-| Omukambisi Logistics & Inventory (academic project) | Inventory, sales, purchasing, customer orders, deliveries, and fleet tools | [Open repository](https://github.com/Nyamwezi-art/Omukambisi-Inventory) |
-| PocketMate | Student budgeting and personal finance tracker | [Open repository](https://github.com/Nyamwezi-art/PocketMate) |
-| SmartFleet | Fleet, trip, fuel, and maintenance management | [Open repository](https://github.com/Nyamwezi-art/SmartFleet) |
-| Inventory Management System (personal project) | Stock, purchasing, sales, returns, customers, suppliers, expenses, and reports | [Open repository](https://github.com/Nyamwezi-art/Inventory-Management-System) |
-| Mini ERP System | CRM, finance, fleet, logistics, and sales modules | [Open repository](https://github.com/Nyamwezi-art/Mini-ERP-System) |
-| Construction Management System | Construction inventory, deliveries, trucks, sales, finance, and reporting | [Open repository](https://github.com/Nyamwezi-art/Construction-Management-System) |
-| Course Registration System | Java coursework for students, lecturers, units, grades, and registration | [Open repository](https://github.com/Nyamwezi-art/Course-Registration-System) |
-
-
-## Run the portfolio locally
+## Run locally
 
 1. Clone this repository.
-2. Open index.html in a browser.
+2. Open `index.html` in a browser.
 
-The portfolio uses plain HTML, CSS, and JavaScript. It does not need a database or build step.
+The portfolio uses plain HTML, CSS, and JavaScript. It needs no database or build step.
 
-## Hosting notes
+## Hosting
 
-GitHub Pages hosts the static portfolio. It does not run PHP or MySQL, so PHP/MySQL projects need a PHP-capable web host and a database for public live demos.
+GitHub Pages hosts the static portfolio. PHP/MySQL projects need a PHP-capable host and a database for public live demos.
 
 ## Contact
 
