@@ -23,19 +23,18 @@ Personal portfolio for Ezra Khisa, an ICT student at KCA University in Kenya, fo
 
 ## Projects
 
-Each project link opens the GitHub source repository. Only the portfolio is currently deployed as a live website; the PHP/MySQL applications need PHP-capable hosting to run as public demos.
+The portfolio introduces seven practical software projects across inventory, finance, transport, construction, and education. Each project card opens its source code.
 
 | Project | Summary | Source |
 | --- | --- | --- |
-| Omukambisi Inventory | Inventory, sales, purchasing, suppliers, deliveries, and fleet tools | [Open repository](https://github.com/Nyamwezi-art/Omukambisi-Inventory) |
+| Omukambisi Logistics & Inventory (academic project) | Inventory, sales, purchasing, customer orders, deliveries, and fleet tools | [Open repository](https://github.com/Nyamwezi-art/Omukambisi-Inventory) |
 | PocketMate | Student budgeting and personal finance tracker | [Open repository](https://github.com/Nyamwezi-art/PocketMate) |
 | SmartFleet | Fleet, trip, fuel, and maintenance management | [Open repository](https://github.com/Nyamwezi-art/SmartFleet) |
-| Inventory Management System | Stock, sales, purchases, customers, suppliers, expenses, and reports | [Open repository](https://github.com/Nyamwezi-art/Inventory-Management-System) |
+| Inventory Management System (personal project) | Stock, purchasing, sales, returns, customers, suppliers, expenses, and reports | [Open repository](https://github.com/Nyamwezi-art/Inventory-Management-System) |
 | Mini ERP System | CRM, finance, fleet, logistics, and sales modules | [Open repository](https://github.com/Nyamwezi-art/Mini-ERP-System) |
 | Construction Management System | Construction inventory, deliveries, trucks, sales, finance, and reporting | [Open repository](https://github.com/Nyamwezi-art/Construction-Management-System) |
 | Course Registration System | Java coursework for students, lecturers, units, grades, and registration | [Open repository](https://github.com/Nyamwezi-art/Course-Registration-System) |
 
-The Transport Management Information System (TMIS) is shown in the portfolio as a concept, not as a completed repository.
 
 ## Run the portfolio locally
 
